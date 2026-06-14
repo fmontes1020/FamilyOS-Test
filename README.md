@@ -1,3 +1,2 @@
 # FamilyOS-Test
-
-Test repository for Codex capability assessments.
+Test repo for codex
